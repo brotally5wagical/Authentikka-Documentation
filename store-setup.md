@@ -261,7 +261,7 @@ Three columns on desktop, two on tablet, one on phone.
 
 ### 4.3 Add the category bar above the tiles
 
-Put the `[store_menu]` shortcode in an HTML module just above the tiles. See the separate guide **store-category-menu-guide.md** for the full setup (menu, snippet, CSS, phone dropdown).
+Put the `[store_menu]` shortcode in an HTML module just above the tiles. See the separate guide **store-navbar.md** for the full setup (menu, snippet, CSS, phone dropdown).
 
 ### 4.4 Add a short heading and "All products" if needed
 
